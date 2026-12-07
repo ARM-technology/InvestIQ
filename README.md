@@ -24,4 +24,4 @@ InvestIQ/
 ├── saveapienv.py    # .env configuration manager for GEMINI_API_KEY and GEMINI_MODEL
 ├── sends.py         # X GraphQL (CreateTweet) request builder and 120-char validator
 ├── investiq.db      # Auto-generated SQLite database
-└── .env             # Local Gemini API configuration (not tracked in Git)
+└── .env             # Local Gemini API configuration 
